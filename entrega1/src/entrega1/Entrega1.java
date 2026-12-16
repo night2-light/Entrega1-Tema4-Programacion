@@ -140,16 +140,19 @@ public class Entrega1 {
 		frmTienda.getContentPane().add(btnMas1);
 		
 		textField1 = new JTextField();
+		textField1.setText("0");
 		textField1.setBounds(174, 37, 44, 27);
 		frmTienda.getContentPane().add(textField1);
 		textField1.setColumns(10);
 		
 		textField2 = new JTextField();
+		textField2.setText("0");
 		textField2.setColumns(10);
 		textField2.setBounds(175, 86, 44, 27);
 		frmTienda.getContentPane().add(textField2);
 		
 		textField3 = new JTextField();
+		textField3.setText("0");
 		textField3.setColumns(10);
 		textField3.setBounds(175, 136, 44, 27);
 		frmTienda.getContentPane().add(textField3);
